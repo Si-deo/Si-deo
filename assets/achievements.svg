@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 356" width="900" height="356" role="img" aria-label="Siya Deo achievements and education in ASCII format">
+<defs>
+  <linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#8A2BE2"/><stop offset="1" stop-color="#19e3e6"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b16"/><stop offset="1" stop-color="#141029"/></linearGradient>
+  <clipPath id="win"><rect width="900" height="356" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#win)" font-family="'Fira Code','JetBrains Mono',Consolas,Menlo,'Courier New',monospace">
+  <rect width="900" height="356" fill="url(#bg)"/>
+  <rect width="900" height="38" fill="#15122a"/>
+  <circle cx="22" cy="19" r="5.5" fill="#ff5f57" opacity=".88"/><circle cx="42" cy="19" r="5.5" fill="#febc2e" opacity=".88"/><circle cx="62" cy="19" r="5.5" fill="#28c840" opacity=".88"/>
+  <text x="450.0" y="23" text-anchor="middle" font-size="11.5" fill="#7b7399">siya@nepal: ~/achievements.log</text>
+  <g font-size="11.5"><text x="26.0" y="66.0" fill="#b47cff" textLength="27.2" lengthAdjust="spacing">siya</text><text x="53.2" y="66.0" fill="#7b7399" textLength="6.8" lengthAdjust="spacing">@</text><text x="60.0" y="66.0" fill="#19e3e6" textLength="34.0" lengthAdjust="spacing">nepal</text><text x="94.0" y="66.0" fill="#7b7399" textLength="27.2" lengthAdjust="spacing">:~$ </text><text x="121.2" y="66.0" fill="#e8e4f5" textLength="156.4" lengthAdjust="spacing">./achievements.sh --log</text></g>
+  <text x="874" y="66" text-anchor="end" font-size="10" fill="#4ade80">[ 6 / 6 UNLOCKED ]</text>
+  <g>
+    <rect x="26" y="82" width="268" height="118" rx="6" fill="#0f0c20" stroke="#b47cff" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="6 2"/>
+    <g font-size="11" font-weight="700"><text x="38.0" y="104.0" fill="#b47cff" textLength="138.6" lengthAdjust="spacing">[*] BSc.CSIT ENROLLED</text></g>
+    <g font-size="10.5"><text x="38.0" y="122.0" fill="#e8e4f5" textLength="147.2" lengthAdjust="spacing">| Ambition Guru College</text><text x="38.0" y="143.0" fill="#c4bddb" textLength="153.6" lengthAdjust="spacing">|-- Rajarshi Janak Univ.</text><text x="38.0" y="160.0" fill="#c4bddb" textLength="128.0" lengthAdjust="spacing">|-- Kathmandu, Nepal</text></g>
+    <g font-size="9.8" font-weight="700"><text x="38.0" y="182.0" fill="#4ade80" textLength="107.1" lengthAdjust="spacing">+-- [2026] ACTIVE</text></g>
+  </g>  <g>
+    <rect x="316" y="82" width="268" height="118" rx="6" fill="#0f0c20" stroke="#19e3e6" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="6 2"/>
+    <g font-size="11" font-weight="700"><text x="328.0" y="104.0" fill="#19e3e6" textLength="145.2" lengthAdjust="spacing">[+] CYBERSECURITY CERT</text></g>
+    <g font-size="10.5"><text x="328.0" y="122.0" fill="#e8e4f5" textLength="160.0" lengthAdjust="spacing">| Cyber Security Training</text><text x="328.0" y="143.0" fill="#c4bddb" textLength="153.6" lengthAdjust="spacing">|-- Prashikshan &amp; Career</text><text x="328.0" y="160.0" fill="#c4bddb" textLength="115.2" lengthAdjust="spacing">|-- Jun - Jul 2025</text></g>
+    <g font-size="9.8" font-weight="700"><text x="328.0" y="182.0" fill="#4ade80" textLength="119.7" lengthAdjust="spacing">+-- [CERT] UNLOCKED</text></g>
+  </g>  <g>
+    <rect x="606" y="82" width="268" height="118" rx="6" fill="#0f0c20" stroke="#ff2bd6" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="6 2"/>
+    <g font-size="11" font-weight="700"><text x="618.0" y="104.0" fill="#ff2bd6" textLength="151.8" lengthAdjust="spacing">[+] AI WITH PYTHON CERT</text></g>
+    <g font-size="10.5"><text x="618.0" y="122.0" fill="#e8e4f5" textLength="160.0" lengthAdjust="spacing">| AI with Python Training</text><text x="618.0" y="143.0" fill="#c4bddb" textLength="153.6" lengthAdjust="spacing">|-- Prashikshan &amp; Career</text><text x="618.0" y="160.0" fill="#c4bddb" textLength="115.2" lengthAdjust="spacing">|-- Jun - Jul 2025</text></g>
+    <g font-size="9.8" font-weight="700"><text x="618.0" y="182.0" fill="#4ade80" textLength="119.7" lengthAdjust="spacing">+-- [CERT] UNLOCKED</text></g>
+  </g>  <g>
+    <rect x="26" y="214" width="268" height="118" rx="6" fill="#0f0c20" stroke="#4ade80" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="6 2"/>
+    <g font-size="11" font-weight="700"><text x="38.0" y="236.0" fill="#4ade80" textLength="158.4" lengthAdjust="spacing">[#] FLOWER DAY 1ST PLACE</text></g>
+    <g font-size="10.5"><text x="38.0" y="254.0" fill="#e8e4f5" textLength="147.2" lengthAdjust="spacing">| Prasadi Academy Event</text><text x="38.0" y="275.0" fill="#c4bddb" textLength="140.8" lengthAdjust="spacing">|-- First Place Winner</text><text x="38.0" y="292.0" fill="#c4bddb" textLength="147.2" lengthAdjust="spacing">|-- Lalitpur, 2081 B.S.</text></g>
+    <g font-size="9.8" font-weight="700"><text x="38.0" y="314.0" fill="#4ade80" textLength="113.4" lengthAdjust="spacing">+-- [1ST] UNLOCKED</text></g>
+  </g>  <g>
+    <rect x="316" y="214" width="268" height="118" rx="6" fill="#0f0c20" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="6 2"/>
+    <g font-size="11" font-weight="700"><text x="328.0" y="236.0" fill="#f59e0b" textLength="151.8" lengthAdjust="spacing">[^] GRADE XII (NEB) 3.6</text></g>
+    <g font-size="10.5"><text x="328.0" y="254.0" fill="#e8e4f5" textLength="166.4" lengthAdjust="spacing">| Science (Biology) · 2025</text><text x="328.0" y="275.0" fill="#c4bddb" textLength="121.6" lengthAdjust="spacing">|-- Prasadi Academy</text><text x="328.0" y="292.0" fill="#c4bddb" textLength="121.6" lengthAdjust="spacing">|-- Lalitpur, Nepal</text></g>
+    <g font-size="9.8" font-weight="700"><text x="328.0" y="314.0" fill="#4ade80" textLength="138.6" lengthAdjust="spacing">+-- [3.6 GPA] UNLOCKED</text></g>
+  </g>  <g>
+    <rect x="606" y="214" width="268" height="118" rx="6" fill="#0f0c20" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="6 2"/>
+    <g font-size="11" font-weight="700"><text x="618.0" y="236.0" fill="#38bdf8" textLength="138.6" lengthAdjust="spacing">[=] GRADE X (SEE) 3.5</text></g>
+    <g font-size="10.5"><text x="618.0" y="254.0" fill="#e8e4f5" textLength="134.4" lengthAdjust="spacing">| Secondary Education</text><text x="618.0" y="275.0" fill="#c4bddb" textLength="153.6" lengthAdjust="spacing">|-- Little Flower School</text><text x="618.0" y="292.0" fill="#c4bddb" textLength="108.8" lengthAdjust="spacing">|-- Batch of 2023</text></g>
+    <g font-size="9.8" font-weight="700"><text x="618.0" y="314.0" fill="#4ade80" textLength="138.6" lengthAdjust="spacing">+-- [3.5 GPA] UNLOCKED</text></g>
+  </g>
+</g>
+<rect x=".75" y=".75" width="898.5" height="354.5" rx="14" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+</svg>

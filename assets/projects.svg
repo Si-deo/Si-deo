@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Siya Deo featured projects in ASCII format">
+<defs>
+  <linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#8A2BE2"/><stop offset="1" stop-color="#19e3e6"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b16"/><stop offset="1" stop-color="#141029"/></linearGradient>
+  <clipPath id="win"><rect width="900" height="260" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#win)" font-family="'Fira Code','JetBrains Mono',Consolas,Menlo,'Courier New',monospace">
+  <rect width="900" height="260" fill="url(#bg)"/>
+  <rect width="900" height="38" fill="#15122a"/>
+  <circle cx="22" cy="19" r="5.5" fill="#ff5f57" opacity=".88"/><circle cx="42" cy="19" r="5.5" fill="#febc2e" opacity=".88"/><circle cx="62" cy="19" r="5.5" fill="#28c840" opacity=".88"/>
+  <text x="450.0" y="23" text-anchor="middle" font-size="11.5" fill="#7b7399">siya@nepal: ~/projects/featured.asc</text>
+  <g font-size="11.5"><text x="26.0" y="66.0" fill="#b47cff" textLength="27.2" lengthAdjust="spacing">siya</text><text x="53.2" y="66.0" fill="#7b7399" textLength="6.8" lengthAdjust="spacing">@</text><text x="60.0" y="66.0" fill="#19e3e6" textLength="34.0" lengthAdjust="spacing">nepal</text><text x="94.0" y="66.0" fill="#7b7399" textLength="27.2" lengthAdjust="spacing">:~$ </text><text x="121.2" y="66.0" fill="#e8e4f5" textLength="163.2" lengthAdjust="spacing">tree ~/projects/featured</text></g>
+  <text x="874" y="66" text-anchor="end" font-size="10" fill="#7b7399">[ 3 / 3 FEATURED ]</text>
+  <g>
+    <rect x="26" y="82" width="268" height="136" rx="6" fill="#0f0c20" stroke="#b47cff" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="6 2"/>
+    <text x="282" y="104" text-anchor="end" font-size="9.5" font-weight="700" fill="#4ade80">[*]
+      <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="0.00s" repeatCount="indefinite"/>
+    </text>
+    <g font-size="11" font-weight="700"><text x="38.0" y="104.0" fill="#b47cff" textLength="138.6" lengthAdjust="spacing">+-[ 01 // Portfolio ]</text></g>
+    <g font-size="10.5"><text x="38.0" y="124.0" fill="#e8e4f5" textLength="160.0" lengthAdjust="spacing">| Personal Portfolio Site</text><text x="38.0" y="146.0" fill="#c4bddb" textLength="192.0" lengthAdjust="spacing">|-- Mobile-first responsive UI</text><text x="38.0" y="164.0" fill="#c4bddb" textLength="192.0" lengthAdjust="spacing">|-- Interactive cyber terminal</text></g>
+    <g font-size="10" font-weight="700"><text x="38.0" y="190.0" fill="#b47cff" textLength="132.3" lengthAdjust="spacing">+-&gt; [HTML5][CSS3][JS]</text></g>
+  </g>  <g>
+    <rect x="316" y="82" width="268" height="136" rx="6" fill="#0f0c20" stroke="#19e3e6" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="6 2"/>
+    <text x="572" y="104" text-anchor="end" font-size="9.5" font-weight="700" fill="#4ade80">[*]
+      <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="0.35s" repeatCount="indefinite"/>
+    </text>
+    <g font-size="11" font-weight="700"><text x="328.0" y="104.0" fill="#19e3e6" textLength="158.4" lengthAdjust="spacing">+-[ 02 // Student Mgmt ]</text></g>
+    <g font-size="10.5"><text x="328.0" y="124.0" fill="#e8e4f5" textLength="147.2" lengthAdjust="spacing">| Student Record System</text><text x="328.0" y="146.0" fill="#c4bddb" textLength="179.2" lengthAdjust="spacing">|-- Add/search/update/delete</text><text x="328.0" y="164.0" fill="#c4bddb" textLength="192.0" lengthAdjust="spacing">|-- File Handling &amp; validation</text></g>
+    <g font-size="10" font-weight="700"><text x="328.0" y="190.0" fill="#19e3e6" textLength="163.8" lengthAdjust="spacing">+-&gt; [Python][SQLite][CRUD]</text></g>
+  </g>  <g>
+    <rect x="606" y="82" width="268" height="136" rx="6" fill="#0f0c20" stroke="#4ade80" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="6 2"/>
+    <text x="862" y="104" text-anchor="end" font-size="9.5" font-weight="700" fill="#4ade80">[*]
+      <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="0.70s" repeatCount="indefinite"/>
+    </text>
+    <g font-size="11" font-weight="700"><text x="618.0" y="104.0" fill="#4ade80" textLength="151.8" lengthAdjust="spacing">+-[ 03 // Calc &amp; Quiz ]</text></g>
+    <g font-size="10.5"><text x="618.0" y="124.0" fill="#e8e4f5" textLength="147.2" lengthAdjust="spacing">| Calculator &amp; Quiz App</text><text x="618.0" y="146.0" fill="#c4bddb" textLength="179.2" lengthAdjust="spacing">|-- Modular Python functions</text><text x="618.0" y="164.0" fill="#c4bddb" textLength="198.4" lengthAdjust="spacing">|-- Loops &amp; CLI problem solving</text></g>
+    <g font-size="10" font-weight="700"><text x="618.0" y="190.0" fill="#4ade80" textLength="151.2" lengthAdjust="spacing">+-&gt; [Python][CLI][Logic]</text></g>
+  </g>
+  <text x="450" y="242" text-anchor="middle" font-size="9.5" fill="#7b7399" letter-spacing="1">+-- PORTAL: siyadeo.vercel.app --+</text>
+</g>
+<rect x=".75" y=".75" width="898.5" height="258.5" rx="14" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+</svg>
