@@ -84,7 +84,7 @@ def header():
     sub_w = len(sub) * sub_cw
     sub_x = (W - sub_w) / 2.0
 
-    bar = '[?] Google Me: "Siya Deo"  |  siyadeo.vercel.app'
+    bar = '[?] Google Me: "Siya Deo"  |  siyadeo.com.np'
     bar_cw = 7.4
     bar_w = len(bar) * bar_cw
     box_w = bar_w + 36.0
@@ -381,7 +381,7 @@ def ascii_face(image_path):
         (290, "| Projects  : ", "Portfolio · Student Mgmt · Quiz App", CYA),
         (310, "| Honors    : ", "1st Flower Day · Cyber & AI Certs", AMB),
         (330, "| Spoken    : ", "English · Nepali · Maithili · Hindi", INK),
-        (350, "| Portal    : ", "siyadeo.vercel.app", LIL),
+        (350, "| Portal    : ", "siyadeo.com.np", LIL),
     ]
     dossier_parts = []
     for y, k, v, vc in rows:
@@ -486,7 +486,7 @@ def terminal():
         ([], "blank"),
         (prompt("./start_transmission.sh"), "cmd"),
         (ok("uplink established"), "out"),
-        (ok("portal online: siyadeo.vercel.app/#contact"), "out"),
+        (ok("portal online: siyadeo.com.np/#contact"), "out"),
         (prompt(""), "cursor"),
     ]
 
@@ -601,7 +601,7 @@ def stack():
         ("├── DEGREE  BSc.CSIT (RJU)", INK),
         ("├── CAMPUS  Ambition Guru", INK),
         ("├── CODE    Python / C / Web", INK),
-        ("└── PORTAL  siyadeo.vercel.app", INK),
+        ("└── PORTAL  siyadeo.com.np", INK),
     ]
     prof_svg = "".join(text_run(38.0, 320.0 + i * 17.5, txt, col, 6.7) for i, (txt, col) in enumerate(prof_lines))
 
@@ -670,7 +670,7 @@ def projects():
   <g font-size="11.5">{p_hdr}</g>
   <text x="874" y="66" text-anchor="end" font-size="10" fill="{DIM}">[ 3 / 3 FEATURED ]</text>
 {"".join(c_svg)}
-  <text x="450" y="242" text-anchor="middle" font-size="9.5" fill="{DIM}" letter-spacing="1">+-- PORTAL: siyadeo.vercel.app --+</text>
+  <text x="450" y="242" text-anchor="middle" font-size="9.5" fill="{DIM}" letter-spacing="1">+-- PORTAL: siyadeo.com.np --+</text>
 </g>
 <rect x=".75" y=".75" width="{W - 1.5}" height="{H - 1.5}" rx="14" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
 </svg>'''
@@ -783,7 +783,7 @@ def footer():
   {ws}
   <text x="500" y="42" font-size="11.5" fill="{CYA}" letter-spacing="2">+--[ // END OF TRANSMISSION ]--+</text>
   <text x="500" y="74" font-size="17" fill="{INK}">| Built with passion and curiosity in Nepal |</text>
-  <text x="500" y="98" font-size="11" fill="{DIM}">+-- (c) 2026 Siya Deo  ::  siyadeo.vercel.app --+</text>
+  <text x="500" y="98" font-size="11" fill="{DIM}">+-- (c) 2026 Siya Deo  ::  siyadeo.com.np --+</text>
 </g>
 <rect x=".75" y=".75" width="{W - 1.5}" height="{H - 1.5}" rx="14" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
 </svg>'''
